@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: #f0f8ff;
+}
+
+h1 {
+    color: navy;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 2px solid navy;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: navy;
+    color: white;
+}
+
+/* Pseudo class */
+tr:nth-child(even) {
+    background-color: lightblue;
+}
+
+tr:hover {
+    background-color: yellow;
+}
